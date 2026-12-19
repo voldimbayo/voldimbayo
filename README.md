@@ -19,7 +19,7 @@
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About me
+## <img src="https://cdn-icons-png.flaticon.com/128/2339/2339864.png" width="30" align="center"/> About me
 
 <table>
 <tr>
@@ -46,7 +46,7 @@ const voldi = {
 </tr>
 </table>
 
-## 🛠️ Tech stack
+## <img src="https://cdn-icons-png.flaticon.com/128/675/675579.png" width="30" align="center"/> Tech stack
 
 <div align="center">
 
@@ -57,7 +57,7 @@ const voldi = {
 
 </div>
 
-## 🚀 My projects
+## <img src="https://cdn-icons-png.flaticon.com/128/1356/1356479.png" width="30" align="center"/> My projects
 
 <table>
 <tr>
@@ -142,7 +142,7 @@ const voldi = {
 </tr>
 </table>
 
-## 📊 GitHub stats
+## <img src="https://cdn-icons-png.flaticon.com/128/2041/2041643.png" width="30" align="center"/> GitHub stats
 
 <div align="center">
 
@@ -151,11 +151,9 @@ const voldi = {
 
 <img src="https://streak-stats.demolab.com?user=voldimbayo&theme=tokyonight&hide_border=true&background=0b1630&ring=39ff88&fire=ffd166&currStreakLabel=39ff88&sideLabels=5ad1ff&dates=cfe8ff" width="70%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=voldimbayo&bg_color=0b1630&color=5ad1ff&line=39ff88&point=ffd166&area=true&hide_border=true" width="100%"/>
-
 </div>
 
-## 🐍 Contribution snake
+## <img src="https://cdn-icons-png.flaticon.com/128/8277/8277654.png" width="30" align="center"/> Contribution snake
 
 <div align="center">
 <picture>
@@ -165,3 +163,5 @@ const voldi = {
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1630,50:1d6b4a,100:39ff88&height=120&section=footer&text=Let's%20build%20something%20great&fontSize=22&fontColor=eaffef&animation=twinkling" width="100%"/>
+
+<p align="center"><sub>Section icons by <a href="https://www.flaticon.com">Flaticon</a></sub></p>
