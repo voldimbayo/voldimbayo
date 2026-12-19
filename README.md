@@ -163,5 +163,3 @@ const voldi = {
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1630,50:1d6b4a,100:39ff88&height=120&section=footer&text=Let's%20build%20something%20great&fontSize=22&fontColor=eaffef&animation=twinkling" width="100%"/>
-
-<p align="center"><sub>Section icons by <a href="https://www.flaticon.com">Flaticon</a></sub></p>
