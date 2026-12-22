@@ -28,7 +28,7 @@
 ```js
 const voldi = {
   role:       "Full-Stack & Mobile Developer",
-  company:    "Founder @ TalentGrid",
+  company:    "Founder @ Axia and TalentGrid",
   basedIn:    "Nairobi, Kenya 🇰🇪  ·  from Katanga, DRC 🇨🇩",
   experience: "5+ years",
   focus:      ["Custom business solutions", "Mobile apps", "AI integrations"],
